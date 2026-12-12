@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10100f">
+<title>SOLO DESTINATIONS — Discover More</title>
+<style>
+:root{--ink:#11110f;--muted:#77766f;--gold:#c6a45b;--cream:#f7f4ed;--paper:#fffefa;--line:#e9e4d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.topbar{background:#10100f;color:#f8f5ed;padding:13px 5.5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.12em}.topbar span:last-child{color:#d7bd82}
+header{background:#fffefa;display:flex;align-items:center;justify-content:space-between;padding:20px 5.5%;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:.08em}.brand b{color:var(--gold);font-weight:500}.brand small{display:block;font:9px Inter, sans-serif;letter-spacing:.28em;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:25px;font-size:13px;color:#4c4a44}nav a:hover{color:#a17e36}.nav-cta{border:1px solid var(--gold);padding:10px 15px;border-radius:2px}
+.hero{min-height:490px;background:linear-gradient(90deg,rgba(10,12,11,.83),rgba(10,12,11,.25)),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;padding:75px 7%;color:white}
+.hero-inner{max-width:680px}.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:#e1c785}.hero h1{font:clamp(42px,7vw,76px)/.99 Georgia,serif;font-weight:400;margin:18px 0}.hero p{max-width:510px;color:#e8e5dd;line-height:1.7;font-size:15px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:0;padding:14px 20px;background:var(--gold);color:#17150f;font-weight:700;font-size:12px;letter-spacing:.08em;cursor:pointer}.btn-outline{background:transparent;color:white;border:1px solid #d8c18d}
+.search-wrap{max-width:1100px;margin:-42px auto 0;position:relative;padding:0 22px}.search-panel{background:#fffefa;box-shadow:0 15px 45px #17150f18;padding:23px;border:1px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tab{background:#f2efe7;border:1px solid transparent;padding:10px 15px;font-size:12px;cursor:pointer;color:#555148}.tab.active{background:#171714;color:#f8f5ed;border-color:var(--gold)}
+.fields{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px}.field label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 7px}.field input,.field select{width:100%;min-height:45px;border:1px solid var(--line);background:#fffefa;padding:10px;font:14px inherit;color:var(--ink);border-radius:0}
+.search-note{font-size:11px;color:var(--muted);margin:13px 0 0}
+section.content{padding:75px 6% 25px;max-width:1300px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}.kicker{font-size:10px;letter-spacing:.22em;color:#9a7837;text-transform:uppercase}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0 0}.section-head p{color:var(--muted);font-size:13px;max-width:380px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);overflow:hidden}.card img{width:100%;height:205px;object-fit:cover;display:block}.card-body{padding:17px}.tag{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#9a7837}.card h3{font:23px Georgia,serif;font-weight:400;margin:8px 0}.card p{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 12px}.card-foot{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;font-size:11px;color:#5e5a50}.empty{padding:28px;background:#fffefa;border:1px solid var(--line);color:var(--muted);grid-column:1/-1}
+.feature-band{margin:55px 0;background:#171714;color:#f8f5ed;padding:50px 7%;display:grid;grid-template-columns:1.2fr 1fr;gap:35px;align-items:center}.feature-band h2{font:38px Georgia,serif;font-weight:400;margin:10px 0}.feature-band p{color:#c7c2b6;line-height:1.7;font-size:13px}.feature-points{display:grid;grid-template-columns:1fr 1fr;gap:18px}.point{border-left:1px solid var(--gold);padding-left:13px}.point b{display:block;color:#e4cb91;font:18px Georgia,serif;margin-bottom:5px}.point span{font-size:11px;color:#c7c2b6;line-height:1.5}
+footer{background:#10100f;color:#f8f5ed;padding:35px 6%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px}footer p{color:#aaa69c;max-width:420px;line-height:1.6}.disclaimer{font-size:10px;color:#9d998e;margin-top:20px}
+@media(max-width:760px){header{padding:16px 5%;}nav{gap:12px}nav a:not(.nav-cta){display:none}.hero{min-height:440px;padding:60px 7%}.fields{grid-template-columns:1fr 1fr}.fields .field:first-child{grid-column:1/-1}.fields .btn{grid-column:1/-1}.cards{grid-template-columns:1fr}.card img{height:220px}.section-head{display:block}.feature-band{grid-template-columns:1fr;padding:38px 7%}.search-wrap{margin-top:-28px}.brand{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>SOLO 7 FIGURE MEDIA PRESENTS</span><span>DISCOVER MORE. TRAVEL BETTER.</span></div>
+<header>
+  <a class="brand" href="#">SOLO <b>DESTINATIONS</b><small>THE WORLD, WITHIN REACH</small></a>
+  <nav><a href="#discover">Discover</a><a href="#flights">Flights</a><a href="#hospitality">Hospitality</a><a class="nav-cta" href="#search">Plan a trip</a></nav>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A new way to explore the world</div>
+  <h1>Find your place<br>in the world.</h1>
+  <p>Discover remarkable restaurants, hotels and lodges. Explore flight options. Shape a journey around your destination, your taste and your budget.</p>
+  <div class="hero-actions"><a class="btn" href="#search">START EXPLORING</a><a class="btn btn-outline" href="#discover">EXPLORE DESTINATIONS</a></div>
+ </div>
+</section>
+<div class="search-wrap" id="search">
+ <div class="search-panel">
+  <div class="tabs" role="tablist">
+   <button class="tab active" data-kind="all">Explore all</button><button class="tab" data-kind="restaurant">Restaurants</button><button class="tab" data-kind="stay">Hotels & lodges</button><button class="tab" data-kind="flight">Flights</button>
+  </div>
+  <form id="finder">
+   <div class="fields">
+    <div class="field"><label for="destination">Where do you want to go?</label><input id="destination" placeholder="City, region or country" autocomplete="off"></div>
+    <div class="field"><label for="budget">Your budget (optional)</label><input id="budget" type="number" min="0" placeholder="e.g. 2500"></div>
+    <div class="field"><label for="currency">Currency</label><select id="currency"><option>ZAR</option><option>USD</option><option>EUR</option><option>GBP</option></select></div>
+    <button class="btn" type="submit">FIND OPTIONS</button>
+   </div>
+  </form>
+  <p class="search-note">Prototype search uses sample listings only. Live inventory, prices and bookings will be connected through travel partners.</p>
+ </div>
+</div>
+<section class="content" id="discover">
+ <div class="section-head"><div><div class="kicker">Curated inspiration</div><h2>Discover somewhere extraordinary.</h2></div><p>From memorable meals to beautiful stays, start with a place that feels right.</p></div>
+ <div class="cards" id="results">
+  <article class="card" data-kind="restaurant" data-place="cape town south africa">
+   <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Elegant restaurant dining room">
+   <div class="card-body"><div class="tag">Restaurant · Cape Town, South Africa</div><h3>Dining worth travelling for</h3><p>Explore distinctive dining rooms, local flavours and memorable tables.</p><div class="card-foot"><span>Sample discovery card</span><span>Explore dining →</span></div></div>
+  </article>
+  <article class="card" data-kind="stay" data-place="cape town south africa">
+   <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Luxury hotel pool">
+   <div class="card-body"><div class="tag">Hotel · Cape Town, South Africa</div><h3>Stay somewhere special</h3><p>Compare stays by location, comfort, facilities and the price that suits you.</p><div class="card-foot"><span>Sample discovery card</span><span>Explore stays →</span></div></div>
+  </article>
+  <article class="card" data-kind="stay" data-place="kruger mpumalanga south africa">
+   <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80" alt="Safari lodge in a natural landscape">
+   <div class="card-body"><div class="tag">Lodge · Kruger region, South Africa</div><h3>Closer to the wild</h3><p>Find a lodge for a restorative escape, a safari or a special occasion.</p><div class="card-foot"><span>Sample discovery card</span><span>Explore lodges →</span></div></div>
+  </article>
+ </div>
+</section>
+<section class="feature-band" id="flights">
+ <div><div class="kicker">Your journey starts here</div><h2>Flights, stays and dining. Connected.</h2><p>SOLO DESTINATIONS is designed to bring the pieces of a trip together. Flight search and comparison will be powered by travel partners, with direct booking enabled wherever a supported partner allows it.</p><a class="btn" href="#search">PLAN YOUR JOURNEY</a></div>
+ <div class="feature-points">
+  <div class="point"><b>Global reach</b><span>Discover destinations across countries and continents.</span></div>
+  <div class="point"><b>Budget aware</b><span>Find options that fit the amount you want to spend.</span></div>
+  <div class="point"><b>One discovery hub</b><span>Restaurants, hotels and lodges in one experience.</span></div>
+  <div class="point"><b>Partner bookings</b><span>Compare first, then book through supported providers.</span></div>
+ </div>
+</section>
+<section class="content" id="hospitality">
+ <div class="section-head"><div><div class="kicker">For hospitality partners</div><h2>Be discovered by the world.</h2></div><p>A future partner space for restaurants, hotels and lodges to showcase their offering to travellers.</p></div>
+ <div class="feature-points" style="background:#fffefa;padding:24px;border:1px solid var(--line)">
+  <div class="point"><b>Showcase your venue</b><span>Photos, facilities, menus and key details.</span></div>
+  <div class="point"><b>Reach new guests</b><span>Connect with travellers searching by place and budget.</span></div>
+ </div>
+</section>
+</main>
+<footer><div><div class="brand">SOLO <b>DESTINATIONS</b></div><p>Discover more. Travel better. A global hospitality and travel discovery platform by SOLO 7 FIGURE MEDIA.</p></div><div>© 2026 SOLO 7 FIGURE MEDIA<br><span class="disclaimer">Early prototype · Sample content only · Not a live booking service</span></div></footer>
+<script>
+let selectedKind="all";
+const tabs=[...document.querySelectorAll(".tab")];
+tabs.forEach(t=>t.addEventListener("click",()=>{tabs.forEach(x=>x.classList.remove("active"));t.classList.add("active");selectedKind=t.dataset.kind;}));
+document.getElementById("finder").addEventListener("submit",e=>{
+ e.preventDefault();
+ const place=document.getElementById("destination").value.trim().toLowerCase();
+ const cards=[...document.querySelectorAll("#results .card")];
+ let shown=0;
+ cards.forEach(card=>{
+  const kindMatch=selectedKind==="all"||selectedKind==="flight" ? selectedKind!=="flight" : card.dataset.kind===selectedKind;
+  const placeMatch=!place||card.dataset.place.includes(place)||place.split(/\s+/).some(word=>word.length>2&&card.dataset.place.includes(word));
+  const match=kindMatch&&placeMatch;
+  card.style.display=match?"":"none";if(match)shown++;
+ });
+ let empty=document.querySelector(".empty");
+ if(!shown){if(!empty){empty=document.createElement("div");empty.className="empty";document.getElementById("results").appendChild(empty);}empty.textContent=selectedKind==="flight"?"Flight search will be activated when flight partner connections are added. This prototype does not show live fares.":"No sample listings match that search. Live destination listings will be added through data partners.";}
+ else if(empty)empty.remove();
+ document.getElementById("discover").scrollIntoView({behavior:"smooth"});
+});
+</script>
+</body>
+</html>
