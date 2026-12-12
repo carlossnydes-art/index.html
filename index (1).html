@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10100f">
+<title>SOLO DESTINATIONS — Discover More</title>
+<style>
+:root{--ink:#171714;--gold:#c6a45b;--cream:#f7f4ed;--paper:#fffefa;--muted:#77766f;--line:#e9e4d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,system-ui,sans-serif}
+.top{background:#10100f;color:#f8f5ed;padding:12px 5%;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.14em}
+header{background:var(--paper);padding:18px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{font:24px Georgia,serif;letter-spacing:.06em}.brand b{color:var(--gold);font-weight:400}.brand small{display:block;font:9px Arial;letter-spacing:.25em;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:18px;font-size:13px}a{color:inherit;text-decoration:none}
+.hero{padding:70px 7%;color:white;background:linear-gradient(90deg,#10100fe8,#10100f50),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=80') center/cover;min-height:390px}
+.eyebrow,.tag{color:#b18c45;text-transform:uppercase;letter-spacing:.2em;font-size:10px}.hero h1{font:clamp(42px,7vw,72px)/1 Georgia,serif;font-weight:400;max-width:650px;margin:18px 0}.hero p{max-width:540px;line-height:1.7;color:#eee}
+.wrap{max-width:1120px;margin:-35px auto 0;padding:0 18px;position:relative}.panel{background:var(--paper);padding:22px;border:1px solid var(--line);box-shadow:0 12px 40px #0001}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab,button{cursor:pointer;border:1px solid var(--line);padding:12px 15px;background:#f1eee6;color:var(--ink);font-weight:600}.tab.active,.primary{background:var(--ink);color:white;border-color:var(--gold)}
+.fields{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.field label{display:block;font-size:10px;color:var(--muted);letter-spacing:.12em;margin-bottom:7px;text-transform:uppercase}.field input,.field select{width:100%;padding:13px;border:1px solid var(--line);background:white;font-size:15px;min-height:45px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.primary{background:var(--gold);color:#171714;border:0}.note{font-size:11px;color:var(--muted);line-height:1.5}
+section.content{max-width:1200px;margin:auto;padding:65px 5% 20px}.heading{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:22px}.heading h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.heading p{font-size:13px;color:var(--muted);max-width:390px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--paper);border:1px solid var(--line);overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;display:block}.body{padding:16px}.body h3{font:22px Georgia,serif;font-weight:400;margin:8px 0}.body p{font-size:13px;line-height:1.55;color:var(--muted)}.meta{font-size:11px;color:#716b5d;border-top:1px solid var(--line);padding-top:10px}
+.status{padding:12px;background:#f1eee6;font-size:12px;line-height:1.5;margin:14px 0}.status.error{background:#fff0e9;color:#8b3b1e}.status.good{background:#edf5ed;color:#245c31}
+.feature{margin:45px 0;background:#171714;color:white;padding:38px;display:grid;grid-template-columns:1.2fr 1fr;gap:25px}.feature h2{font:34px Georgia,serif;font-weight:400}.feature p{color:#c9c4b8;line-height:1.7;font-size:13px}.points{display:grid;grid-template-columns:1fr 1fr;gap:18px}.point{border-left:1px solid var(--gold);padding-left:12px}.point b{display:block;color:#e4cb91;font:18px Georgia,serif;margin-bottom:5px}
+footer{background:#10100f;color:white;padding:32px 6%;font-size:12px;line-height:1.7;margin-top:50px}footer p{color:#aaa;max-width:520px}
+@media(max-width:700px){nav a:not(:last-child){display:none}.fields{grid-template-columns:1fr 1fr}.field:first-child{grid-column:1/-1}.cards{grid-template-columns:1fr}.heading{display:block}.feature{grid-template-columns:1fr;padding:25px}.hero{min-height:360px;padding-top:55px}.top{font-size:9px}}
+</style>
+</head>
+<body>
+<div class="top"><span>SOLO 7 FIGURE MEDIA PRESENTS</span><span>DISCOVER MORE. TRAVEL BETTER.</span></div>
+<header><a class="brand" href="#">SOLO <b>DESTINATIONS</b><small>THE WORLD, WITHIN REACH</small></a><nav><a href="#discover">Discover</a><a href="#flights">Flights</a><a href="#partners">Partners</a><a href="#search">Plan a trip</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">A new way to explore the world</div><h1>Find your place<br>in the world.</h1><p>Discover remarkable restaurants, hotels and lodges. Explore flight options. Shape a journey around your destination, your taste and your budget.</p></section>
+<div class="wrap" id="search"><div class="panel">
+<div class="tabs"><button class="tab active" data-kind="all">Explore all</button><button class="tab" data-kind="restaurant">Restaurants</button><button class="tab" data-kind="hotel">Hotels</button><button class="tab" data-kind="lodging">Lodges</button><button class="tab" data-kind="flight">Flights</button></div>
+<form id="finder"><div class="fields">
+<div class="field"><label for="destination">Destination</label><input id="destination" placeholder="e.g. Cape Town, South Africa" required></div>
+<div class="field"><label for="budget">Maximum budget (optional)</label><input id="budget" type="number" min="0" placeholder="e.g. 2500"></div>
+<div class="field"><label for="currency">Currency</label><select id="currency"><option>ZAR</option><option>USD</option><option>EUR</option><option>GBP</option></select></div>
+</div><div class="actions"><button class="primary" type="submit">SEARCH DESTINATIONS</button><button type="button" id="sampleBtn">Show sample inspiration</button></div></form>
+<div class="status" id="status">Search real-world restaurants, hotels and lodges using OpenStreetMap community data. Sample inspiration is also available. Live prices and availability are not yet supplied.</div>
+</div></div>
+<section class="content" id="discover"><div class="heading"><div><div class="eyebrow">Explore the world</div><h2>Discover somewhere extraordinary.</h2></div><p>Search real places or browse our sample inspiration. Listings from the map data are not endorsements; confirm details directly before travelling.</p></div><div class="cards" id="results"></div>
+<div class="feature" id="flights"><div><div class="eyebrow">Your journey starts here</div><h2>Flights, stays and dining. Connected.</h2><p>Flight discovery is part of the SOLO DESTINATIONS vision. Live fares and booking links require an airline or flight-search partner connection. We will add this after the accommodation and restaurant discovery foundation is in place.</p><button class="primary" onclick="document.querySelector('[data-kind=flight]').click();document.getElementById('search').scrollIntoView()">EXPLORE FLIGHTS</button></div><div class="points"><div class="point"><b>Global reach</b><span>Discover destinations across countries.</span></div><div class="point"><b>Budget aware</b><span>Search around your travel budget.</span></div><div class="point"><b>One discovery hub</b><span>Restaurants, hotels and lodges.</span></div><div class="point"><b>Partner bookings</b><span>Booking integrations are next.</span></div></div></div>
+</section>
+<section class="content" id="partners"><div class="heading"><div><div class="eyebrow">For hospitality partners</div><h2>Be discovered by the world.</h2></div><p>Restaurants, hotels and lodges will be able to enquire about being featured as the partner programme develops.</p></div><p class="note">Partner listings, paid placements and booking commissions will only be introduced with clear agreements and verified business information.</p></section>
+</main>
+<footer><div class="brand">SOLO <b>DESTINATIONS</b></div><p>Discover more. Travel better. A global hospitality and travel discovery platform by SOLO 7 FIGURE MEDIA.</p>© 2026 SOLO 7 FIGURE MEDIA · Early-stage platform. Sample content and map listings only. Not a live booking service.</footer>
+<script>
+const samples=[
+{kind:"restaurant",name:"Cape Town dining inspiration",place:"Cape Town, South Africa",desc:"Explore distinctive dining rooms, local flavours and memorable tables.",img:"https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"},
+{kind:"hotel",name:"A special place to stay",place:"Cape Town, South Africa",desc:"Compare stays by location, comfort and facilities.",img:"https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80"},
+{kind:"lodging",name:"Closer to the wild",place:"Kruger region, South Africa",desc:"Find a lodge for a safari or a restorative escape.",img:"https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80"}];
+let selected="all",lastItems=[];
+const cards=document.getElementById("results"),statusBox=document.getElementById("status");
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");selected=b.dataset.kind;if(selected==="flight"){statusBox.textContent="Live flight fares are not connected yet. Airline and flight-search partner integration is required.";render([])}else render(lastItems.length?lastItems:samples)}));
+function render(items){cards.innerHTML="";if(!items.length){cards.innerHTML='<div class="status">No results found. Try a nearby city or browse sample inspiration.</div>';return}
+items.forEach(x=>{const el=document.createElement("article");el.className="card";const img=x.img||"https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80";el.innerHTML=`<img src="${img}" alt=""><div class="body"><div class="tag">${x.kindLabel||x.kind||"Discovery"} · ${x.place||"Location from map data"}</div><h3></h3><p></p><div class="meta"></div></div>`;el.querySelector("h3").textContent=x.name;el.querySelector("p").textContent=x.desc||"Open the map listing to check details.";el.querySelector(".meta").textContent=x.address||"Community map listing · verify details before visiting";cards.appendChild(el)})}
+function showSamples(){lastItems=samples.filter(x=>selected==="all"||x.kind===selected);render(lastItems);statusBox.textContent="Showing clearly labelled sample inspiration. These are not live availability or price results."}
+document.getElementById("sampleBtn").addEventListener("click",showSamples);
+document.getElementById("finder").addEventListener("submit",async e=>{e.preventDefault();const place=document.getElementById("destination").value.trim();if(selected==="flight"){statusBox.textContent="Flight search is not live yet. We need a flight-search partner/API to show real fares.";render([]);return}
+statusBox.textContent="Looking up real places near "+place+"…";statusBox.className="status";
+try{
+ const geo=await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&q="+encodeURIComponent(place),{headers:{"Accept":"application/json"}});
+ if(!geo.ok)throw new Error("Location search is temporarily unavailable.");
+ const locations=await geo.json();if(!locations.length)throw new Error("We couldn't find that destination. Try a city and country, for example Cape Town, South Africa.");
+ const {lat,lon}=locations[0],radius=12000;
+ let filter='node["amenity"="restaurant"](around:'+radius+','+lat+','+lon+');way["amenity"="restaurant"](around:'+radius+','+lat+','+lon+');node["tourism"~"hotel|hostel|guest_house|motel|alpine_hut|wilderness_hut"](around:'+radius+','+lat+','+lon+');way["tourism"~"hotel|hostel|guest_house|motel|alpine_hut|wilderness_hut"](around:'+radius+','+lat+','+lon+');node["tourism"="camp_site"](around:'+radius+','+lat+','+lon+');way["tourism"="camp_site"](around:'+radius+','+lat+','+lon+');';
+ const query='[out:json][timeout:25];('+filter+');out center tags 40;';
+ const response=await fetch("https://overpass-api.de/api/interpreter",{method:"POST",body:query});
+ if(!response.ok)throw new Error("The map-data service is busy. Please try again shortly.");
+ const data=await response.json();
+ let found=data.elements.map(el=>{const t=el.tags||{},kind=t.amenity==="restaurant"?"restaurant":(t.tourism==="hotel"||t.tourism==="motel"||t.tourism==="hostel"?"hotel":"lodging");return {kind,kindLabel:kind==="lodging"?"Lodge / guest stay":kind,name:t.name||t.brand||t.operator||"Unnamed "+kind,place:place,address:[t["addr:street"],t["addr:city"]].filter(Boolean).join(", ")||"Address not supplied in map data",desc:[t.cuisine,t.stars&&t.stars+" stars",t.website].filter(Boolean).join(" · ")||"Community map information. Contact the venue to confirm current details."}}).filter(x=>selected==="all"||x.kind===selected);
+ const budget=Number(document.getElementById("budget").value); // Map data has no reliable live prices; budget is not used to invent a price.
+ lastItems=found;render(found);
+ statusBox.className="status good";statusBox.textContent=found.length+" real-world map listings found within approximately 12 km of "+place+". OpenStreetMap data may be incomplete; prices, opening hours and availability are not verified. Budget filtering will work once providers supply reliable prices.";
+}catch(err){statusBox.className="status error";statusBox.textContent=err.message+" You can still browse sample inspiration.";lastItems=[];render([])}
+});
+showSamples();
+</script>
+</body></html>
